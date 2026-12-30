@@ -1,13 +1,24 @@
 [package]
 name = "aabb-collision"
-version = "0.1.0"
-repository = "https://github.com/SuperInstance/aabb-collision"
-documentation = "https://docs.rs/aabb-collision"
-homepage = "https://crates.io/crates/aabb-collision"
-description = "Rust crate"
+version = "0.2.1"
+edition = "2024"
+description = "Axis-aligned bounding box (2D/3D) collision tests with a sweep-and-prune broad phase"
 license = "MIT"
-edition = "2021"
+readme = "README.md"
+documentation = "https://docs.rs/aabb-collision"
+repository = "https://github.com/SuperInstance/aabb-collision"
+keywords = [
+    "aabb",
+    "collision-detection",
+    "bounding-box",
+    "sweep-and-prune",
+    "broad-phase",
+]
+categories = [
+    "algorithms",
+    "graphics",
+    "game-development",
+]
 
-keywords = ["aabb-collision"]
-
+homepage = "https://crates.io/crates/aabb-collision"
 [dependencies]
