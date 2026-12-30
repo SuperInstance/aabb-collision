@@ -2,6 +2,8 @@
 name = "aabb-collision"
 version = "0.1.0"
 repository = "https://github.com/SuperInstance/aabb-collision"
+documentation = "https://docs.rs/aabb-collision"
+homepage = "https://crates.io/crates/aabb-collision"
 description = "Rust crate"
 license = "MIT"
 edition = "2021"
