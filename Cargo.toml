@@ -1,24 +1,16 @@
 [package]
 name = "aabb-collision"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2024"
+rust-version = "1.85"
 description = "Axis-aligned bounding box (2D/3D) collision tests with a sweep-and-prune broad phase"
-license = "MIT"
-readme = "README.md"
-documentation = "https://docs.rs/aabb-collision"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/aabb-collision"
-keywords = [
-    "aabb",
-    "collision-detection",
-    "bounding-box",
-    "sweep-and-prune",
-    "broad-phase",
-]
-categories = [
-    "algorithms",
-    "graphics",
-    "game-development",
-]
-
 homepage = "https://crates.io/crates/aabb-collision"
+documentation = "https://docs.rs/aabb-collision"
+readme = "README.md"
+keywords = ["aabb", "collision-detection", "bounding-box", "sweep-and-prune", "broad-phase"]
+categories = ["algorithms", "graphics", "game-development"]
+exclude = ["target"]
+
 [dependencies]
